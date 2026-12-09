@@ -1,35 +1,48 @@
 <div align="center">
-
-<h2><code>rahul@github:~$ ./contributions.sh</code></h2>
-
-<img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution heatmap" />
-
-<h2><code>rahul@github:~$ whoami</code></h2>
-
-<table>
-<tr>
-<td width="42%" valign="middle" align="center"><img src="./avi-ascii.svg" width="100%" alt="Monochrome ASCII portrait of Rahul Kumar" /></td>
-<td width="58%" valign="middle"><img src="./info-card.svg" width="100%" alt="Rahul Kumar profile information" /></td>
-</tr>
-</table>
-
-<p><code>ML / GenAI / Data Science</code> &nbsp; <code>Research + Software</code> &nbsp; <code>ECE @ BIT Mesra</code></p>
-
+  <img src="assets/banner.svg" alt="Rahul Kumar — ECE, Machine Learning, Research, Software" width="100%">
 </div>
 
----
+<p align="center">
+  <a href="https://github.com/rahulkumar123-123"><img src="assets/btn-github.svg" alt="GitHub" height="40"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rahul-kumar-2004-06-06-rk/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+  &nbsp;
+  <a href="mailto:rahuldba8078@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="40"></a>
+</p>
 
-### `rahul@github:~$ ls ~/projects`
+<img src="assets/h-about.svg" alt="About" width="100%">
 
-| Project | What it does |
-|---|---|
-| [IIT Chicago Internship](https://github.com/rahulkumar123-123/IIT_CHICAGO_Internship_project) | Bioinformatics and machine-learning research |
-| [Parkinson's Speech Detection](https://github.com/rahulkumar123-123/Parkinson-s-speech-detection-) | Speech-based disease prediction with deep learning |
-| [cardmaxxing](https://github.com/rahulkumar123-123/cardmaxxing) | India-focused credit-card recommendation platform |
-| [Customer Churn Analytics](https://github.com/rahulkumar123-123/customer-churn-analytics) | Customer churn analysis and prediction |
+<img src="assets/about.svg" alt="B.Tech ECE at BIT Mesra. AI/ML research intern at Illinois Tech. Speech research on ASR and Wav2Vec 2.0. GSSoC 2026 contributor. Placement Coordinator and IETE Joint Secretary." width="100%">
 
-### `rahul@github:~$ cat stack.txt`
+<br>
 
-`Python` · `C++` · `SQL` · `JavaScript` · `React` · `Node.js` · `MongoDB` · `Power BI` · `Machine Learning` · `Data Analysis`
+<img src="assets/h-projects.svg" alt="Projects" width="100%">
 
-<p align="center"><sub>Self-hosted SVG · No external stats service · Daily contribution refresh via GitHub Actions</sub></p>
+<p align="center">
+  <a href="https://github.com/rahulkumar123-123/IIT_CHICAGO_Internship_project"><img src="assets/card-iit.svg" alt="Illinois Tech Internship: colorectal cancer gene identification with HPA, TCGA-COAD and LINCS data" width="49%"></a>
+  <a href="https://github.com/rahulkumar123-123/Parkinson-s-speech-detection-"><img src="assets/card-parkinsons.svg" alt="Parkinson's Speech Detection with Wav2Vec 2.0, WavLM and AST" width="49%"></a>
+  <a href="https://github.com/rahulkumar123-123/cardmaxxing"><img src="assets/card-cardmaxxing.svg" alt="cardmaxxing: AI credit-card recommender for India" width="49%"></a>
+  <a href="https://github.com/rahulkumar123-123/Multi-agent-research-assistant-"><img src="assets/card-research.svg" alt="ResearchMind: multi-agent AI research assistant" width="49%"></a>
+</p>
+
+<br>
+
+<img src="assets/h-stack.svg" alt="Stack" width="100%">
+
+<img src="assets/stack.svg" alt="Detailed tech stack: languages, speech and audio, ML and data, GenAI and agents, bioinformatics, frontend and backend, databases and cloud, tools" width="100%">
+
+<br>
+
+<img src="assets/h-activity.svg" alt="Contributions" width="100%">
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulkumar123-123/rahulkumar123-123/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulkumar123-123/rahulkumar123-123/output/github-snake.svg">
+    <img alt="Contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/rahulkumar123-123/rahulkumar123-123/output/github-snake-dark.svg" width="100%">
+  </picture>
+</p>
+
+<br>
+
+<img src="assets/footer.svg" alt="Building useful things with data, models and code." width="100%">
