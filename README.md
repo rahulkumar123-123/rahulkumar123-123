@@ -46,3 +46,6 @@
 <br>
 
 <img src="assets/footer.svg" alt="Building useful things with data, models and code." width="100%">
+
+
+[![Rahul Kumar profile views](https://u8views.com/api/v1/github/profiles/155765126/views/day-week-month-total-count.svg)](https://u8views.com/github/rahulkumar123-123)
